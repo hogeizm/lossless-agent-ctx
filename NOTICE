@@ -1,0 +1,22 @@
+# Attribution and Third-Party Notices
+
+## Architectural Inspiration (Clean-Room Implementation)
+
+`lossless-agent-ctx` is an independent, clean-room Rust implementation inspired by the
+Addressable Recall Compaction (ARC) methodology:
+
+- Dang et al. (2026), "Addressable Recall Compaction for Long Context-Window Control
+  in AI Agents" (arXiv:2607.25066).
+- FujitsuResearch/OneCompression (`onecomp.compaction`), MIT License
+  (itself porting concepts from `ARC_compaction_CMU_PJ`, Apache License 2.0).
+
+No source code was copied verbatim from `FujitsuResearch/OneCompression` or
+`ARC_compaction_CMU_PJ`. See `README.md` for why this project chose an
+independent Rust binary over a runtime dependency on `onecomp`.
+
+## Bundled / Linked Crates
+
+- SQLite (bundled via `rusqlite` / `libsqlite3-sys`): Public Domain
+- `rusqlite`: MIT License
+- `serde`, `serde_json`, `sha2`, `regex`, `toml`: MIT OR Apache-2.0
+- `rustix`: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
